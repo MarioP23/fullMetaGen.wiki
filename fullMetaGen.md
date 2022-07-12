@@ -30,25 +30,49 @@ En el análisis de las distintas muestras de forma individual se presentan tres 
 
 Para instalar Anaconda o Miniconda en Linux son necesarios los siguientes pasos:
 
-- Descargar el último shell script con el instalador
+1. Descargar el último shell script con el instalador
 
 `wget https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh`
 
-- Hacer el script descargado ejecutable
+2. Hacer el script descargado ejecutable
 
 `chmod +x Miniconda3-latest-Linux-x86_64.sh`
 
-- Ejecutar el script de instalación
+3. Ejecutar el script de instalación
 
 `/Miniconda3-latest-Linux-x86_64.sh`
 
-- *Cleanup* opcional
+4. *Cleanup* opcional
 
 `rm Miniconda3-latest-Linux-x86_64.sh`
 
-- Testear la instalación
+5. Testear la instalación
 
 `conda update conda`
+
+## Qiime2
+
+En este [link](https://docs.qiime2.org/2022.2/install/native/) se explica cómo se realiza la instalación nativa de Qiime2 mediante la terminal de comandos de Linux. 
+
+1. Descargar el archivo .yml para crear el entorno virtual
+
+`wget https://data.qiime2.org/distro/core/qiime2-2022.2-py38-linux-conda.yml`
+
+2. Crear el entorno virtual
+
+`conda env create -n qiime2-2022.2 --file qiime2-2022.2-py38-linux-conda.yml`
+
+3. *Cleanup* opcional
+
+`rm qiime2-2022.2-py38-linux-conda.yml`
+
+4. Activar el entorno de Qiime2
+
+`conda activate qiime2-2022.2`
+
+5. Testear la instalación
+
+`qiime --help`
 
 # Ejecución del análisis
 
