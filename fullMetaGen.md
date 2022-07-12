@@ -18,15 +18,11 @@ Para referir la presencia de una especie en una muestra o población, se utiliza
 
 ### Análisis de diversidad
 
+Uno de los principales indicadores de la riqueza de las muestras, que complementa al análisis taxonómico es la **diversidad alfa y beta**. El análisis de diversidad permite cuantificar en función de distintos índices la cantidad de especies que hay en una muestra o población (diversidad alfa) o entre distintas muestras o poblaciones (diversidad beta).
 
+# Análisis de muestras individuales. MetaPhlAn3 y ResFinder.
 
-##### Diversidad alfa
-
-##### Diversidad beta
-
-### Genes de resistencia a antibióticos
-
-# Análisis de muestras individuales. MetaPhlAn3
+En el análisis de las distintas muestras de forma individual se presentan tres etapas principales: el análisis filogenético, análisis taxonómico y análisis de genes de resistencia a antibióticos. El análisis filogenético y taxonómico se realiza mediante la herramienta desarrollada por la Universidad de Harvard [MetaPhlAn3](https://github.com/biobakery/biobakery/wiki/metaphlan3), la cual realiza un perfil taxonómico de una o varias muestras metagenómicas obtenidas por shallow shotgun, y a partir de este perfil taxonómico se pueden realizar representaciones del árbol filogenético de las especies presentes en la muestra mediante el software [Krona](https://github.com/marbl/Krona) o [GraPhlAn](https://github.com/biobakery/graphlan). Para el análisis de genes de resistencia a antibióticos se utiliza el software [ResFinder](https://github.com/cadms/resfinder), el cual identifica genes total o parcialmente identificados en el genoma de las distintas especies microbianas presentes en las muestras. 
 
 # Requisitos previos
 
