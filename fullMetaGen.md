@@ -14,9 +14,11 @@ El análisis taxonómico permite conocer la *composición taxonómica* de las mu
 
 ### Análisis de abundancia diferencial
 
-
+Para referir la presencia de una especie en una muestra o población, se utiliza el concepto de *abundancia relativa*. A la hora de trabajar con proporciones existe un problema principal: **si cambia la abundancia relativa de una especie, cambia la de todas las demás**. La proporción es un término cuyo valor depende directamente de la cantidad que tengan las distintas especies en la muestra, y a la hora de normalizar un valor proporcional que ha cambiado, se normalizan todos los demás de la misma muestra provocando cambios que realmente no se han producido. Para solventar este problema se realiza un análisis de abundancia diferencial. 
 
 ### Análisis de diversidad
+
+
 
 ##### Diversidad alfa
 
